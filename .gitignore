@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Original dataset files
+data/raw/olist/*.csv
+data/raw/olist/*.zip
+
+# Processed datasets
+data/cleaned/
+data/rejected/
+
+# Environment variables
+.env
